@@ -7,6 +7,6 @@ Welcome to the API-project wiki!
 
 [Current Features](https://github.com/docoess/API-project/wiki/Current-Features)
 
-[Redux state shape]()
+[Redux state shape](https://github.com/docoess/API-project/wiki/Redux-state-shape)
 
 [Planned Features](https://github.com/docoess/API-project/wiki/Planned-Features)
