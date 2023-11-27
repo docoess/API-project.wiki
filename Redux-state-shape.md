@@ -1,0 +1,1 @@
+# State shape for redux
